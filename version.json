@@ -1,4 +1,4 @@
 {
-  "version": "2.0.2",
-  "notes": "Fixes Save backup file and adds Save without photos. Backups now go to Documents › Formation Lap."
+  "version": "2.0.3",
+  "notes": "Fixes invisible text when typing on phones with an older WebView."
 }
