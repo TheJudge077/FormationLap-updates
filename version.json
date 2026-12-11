@@ -1,4 +1,4 @@
 {
-  "version": "1.14.1",
-  "notes": "Fixes the crash when saving a backup. Also adds Save without photos."
+  "version": "2.0.2",
+  "notes": "Fixes Save backup file and adds Save without photos. Backups now go to Documents › Formation Lap."
 }
