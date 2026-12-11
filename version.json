@@ -1,4 +1,4 @@
 {
-  "version": "1.13.0",
-  "notes": "Adds an About section with an unofficial-app notice, and a cleaner header image."
+  "version": "2.0.0",
+  "notes": "Big update: installs as a new app. First save a backup (Backup tab), then install, open the new app and load the backup."
 }
