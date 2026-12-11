@@ -1,4 +1,4 @@
 {
-  "version": "1.14.0",
-  "notes": "Fixes Save backup file: it now saves to Documents › Formation Lap. Install this, then save a backup."
+  "version": "1.14.1",
+  "notes": "Fixes the crash when saving a backup. Also adds Save without photos."
 }
