@@ -1,0 +1,26 @@
+# When a new FormationLap.apk is pushed, publish it as the latest release
+# so the app's "Download" button always gets the newest version.
+name: Publish release
+on:
+  push:
+    branches: [main]
+    paths: ['FormationLap.apk', 'version.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the APK as the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(python3 -c "import json;print(json.load(open('version.json'))['version'])")
+          NOTES=$(python3 -c "import json;print(json.load(open('version.json')).get('notes',''))")
+          if gh release view "v$VER" >/dev/null 2>&1; then
+            gh release upload "v$VER" FormationLap.apk --clobber
+          else
+            gh release create "v$VER" FormationLap.apk --title "Formation Lap $VER" --notes "$NOTES" --latest
+          fi
