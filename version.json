@@ -1,4 +1,4 @@
 {
-  "version": "2.0.0",
-  "notes": "Big update: installs as a new app. First save a backup (Backup tab), then install, open the new app and load the backup."
+  "version": "1.14.0",
+  "notes": "Fixes Save backup file: it now saves to Documents › Formation Lap. Install this, then save a backup."
 }
